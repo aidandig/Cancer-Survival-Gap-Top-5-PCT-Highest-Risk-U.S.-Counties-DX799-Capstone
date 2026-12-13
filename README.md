@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/aidandig/Cancer-Survival-Gap-Top-5-PCT-Highest-Risk-U.S.-Counties-DX799-Capstone/7a84987319ae46829799f894e1c9f99a00fc771d/img/main%20results/cancer_mir_vulnerability_map.svg)
 
 ## Project Summary:
-Developed an unsupervised anomaly detection pipeline across six federal datasets to identify the most vulnerable U.S. counties by cancer mortality-to-incidence ratio (MIR). Flagged counties showed a median 20.8% higher cancer MIR and a 39.3% larger population in poverty than inlier counties. Findings were delivered in both technical and policy-oriented reports.
+Developed an unsupervised anomaly detection pipeline across six federal datasets to identify the most vulnerable U.S. counties by cancer mortality-to-incidence ratio (MIR). Cancer MIR is an age and population adjusted metric to compare the ratio of cancer mortalities and diagnoses for every county in the United States. Flagged counties showed a median 20.8% higher cancer MIR and a 39.3% larger population in poverty than inlier counties. Findings were delivered in both technical and policy-oriented reports.
 
 ## Recommendations:
 
