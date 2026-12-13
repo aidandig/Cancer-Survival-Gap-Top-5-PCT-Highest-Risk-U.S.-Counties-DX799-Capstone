@@ -11,7 +11,7 @@ Developed an unsupervised anomaly detection pipeline across six federal datasets
   - Federally subsidized cancer preventive screening for most vulnerable counties
   - Pass single-payer universal healthcare to significantly reduce income-based disparities, and emphasize research into cancer disparities for people of color.
 
-## Repository Contents
+## Repository Contents:
 
 This repository includes:
   
@@ -20,13 +20,18 @@ This repository includes:
   - [EDA & Data Cleaning Notebooks](https://github.com/aidandig/Cancer-Survival-Gap-Top-5-PCT-Highest-Risk-U.S.-Counties-DX799-Capstone/tree/main/EDA%20%26%20Data%20Cleaning)
   - [EDA & Results Visualizations](https://github.com/aidandig/Cancer-Survival-Gap-Top-5-PCT-Highest-Risk-U.S.-Counties-DX799-Capstone/tree/main/img)
 
-## Topics Covered
+## Topics Covered:
 
   - Healthcare Disparities
   - Anomaly Detection
   - Unsupervised Learning
   - Multiple Imputation
-  - Translating Machine Learning Model Results into Domain-specific Recommendations   
+  - Translating Machine Learning Model Results into Domain-specific Recommendations
+
+## Potential Future Use-Case and Ethical Acknowledgements:
+Applying the pipeline structure, Isolation Forests could be retrained on current data in order to have an up-to-date understanding of cancer survival vulnerability within the United States. A future use-case would be to combine the findings into an interactive dashboard where a policymaker or public health official could easily toggle between features with the U.S. map visualizations. This would be an effective way of showcasing the data alongside the highlighted most vulnerable counties. See [this example](https://github.com/aidandig/Cancer-Survival-Gap-Top-5-PCT-Highest-Risk-U.S.-Counties-DX799-Capstone/blob/main/img/main%20results/food_insecurity_results.svg) for how it could look like once a feature is toggled. 
+
+In a real world setting, it is crucial to understand that multiple imputation used in this project introduced bias and inaccuracy with the results because the imputed values are simply estimates. Additionally, this project had judgement calls with the qualifications for measuring anomaly vote stability. Depending on the use-case, this pipeline can easily be adapted to have a stricter or more lenient cut-off for considering counties true anomalies.
 
 ## Data Sources:
 - [National Cancer Institute](https://statecancerprofiles.cancer.gov/index.html)
