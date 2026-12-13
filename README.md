@@ -13,7 +13,7 @@ Developed an unsupervised anomaly detection pipeline across six federal datasets
 
 This repository includes:
   
-  - (TODO)
+  - [Technical and Non-Technical Reports](https://github.com/aidandig/Cancer-Survival-Gap-Top-5-PCT-Highest-Risk-U.S.-Counties-DX799-Capstone/blob/main/DiGregorio_Aidan_Integrated_Capstone.pdf)
   - (TODO)
   - (TODO)
 
