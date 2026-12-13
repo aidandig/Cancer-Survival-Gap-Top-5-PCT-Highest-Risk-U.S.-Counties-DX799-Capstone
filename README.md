@@ -26,7 +26,7 @@ This repository includes:
   - Anomaly Detection
   - Unsupervised Learning
   - Multiple Imputation
-  - Translating Machine Learning Model Results into Domain-specific Recommendations
+  - Translating Machine Learning Models into Domain-Specific Recommendations
 
 ## Potential Future Use-Case and Ethical Acknowledgements:
 Applying the pipeline structure, Isolation Forests could be retrained on current data in order to have an up-to-date understanding of cancer survival vulnerability within the United States. A future use-case would be to combine the findings into an interactive dashboard where a policymaker or public health official could easily toggle between features with the U.S. map visualizations. This would be an effective way of showcasing the data alongside the highlighted most vulnerable counties. See [this example](https://github.com/aidandig/Cancer-Survival-Gap-Top-5-PCT-Highest-Risk-U.S.-Counties-DX799-Capstone/blob/main/img/main%20results/food_insecurity_results.svg) for how it could look like once a feature is toggled. 
