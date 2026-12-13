@@ -25,7 +25,8 @@ This repository includes:
   - Healthcare Disparities
   - Anomaly Detection
   - Unsupervised Learning
-  - (TODO)  
+  - Multiple Imputation
+  - Translating Machine Learning Model Results into Domain-specific Recommendations   
 
 ## Data Sources:
 - [National Cancer Institute](https://statecancerprofiles.cancer.gov/index.html)
