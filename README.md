@@ -9,7 +9,8 @@ Developed an unsupervised anomaly detection pipeline across six federal datasets
 
   - Minimum $1 billion healthcare infrastructure and hiring investment for most vulnerable states, funded by the state and federal government
   - Federally subsidized cancer preventive screening for most vulnerable counties
-  - Pass single-payer universal healthcare to significantly reduce income-based disparities, and emphasize research into cancer disparities for people of color.
+  - Pass single-payer universal healthcare to significantly reduce income-based disparities
+  - Further invest in research into cancer disparities for people of color
 
 ## Repository Contents:
 
